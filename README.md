@@ -1,68 +1,73 @@
-# 🎓 Certificates & Achievements
+# Certifications & Professional Development
 
-A collection of certificates and recognitions I've earned throughout my journey in **Data Engineering**, **Machine Learning**, and professional development.
+A curated record of my certifications, training programs, and achievements across **Data Engineering, Big Data, Machine Learning, AI, and professional development**.
 
-**Muhammad Mostafa Saadawy**
-Final-year CS & AI Student | Aspiring Data & ML Engineer
+**Muhammad Mostafa Saadawy Amin**  
+Final-year B.Sc. Computer Science & AI Student · Data Engineering
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-saadawy) · [GitHub](https://github.com/Saadawy-AI)
+[GitHub](https://github.com/Saadawy-AI) · [LinkedIn](https://www.linkedin.com/in/muhammad-saadawy)
 
 ---
 
-## 📜 Certificates
+## At a glance
 
-| # | Certificate | Issuer | Date | File |
+- **9 certificates and recognitions**
+- **Data Engineering & Big Data:** Huawei Big Data Associate, Microsoft Data Engineer
+- **Machine Learning:** 92% in Machine Learning for Data Analysis
+- **Recognition:** DEPI Top Performer
+
+---
+
+## Certificates
+
+### Data Engineering & Big Data
+
+| # | Certificate | Issuer | Date | Result |
 |---|---|---|---|---|
-| 1 | 🏆 Top Performer Recognition – DEPI Initiative | Ministry of Communications & Information Technology (MCIT) | 2025 | [View](./01_DEPI_Microsoft_Data_Engineer_Top_Performer_Recognition.pdf) |
-| 2 | Microsoft Data Engineer – Digital Egypt Pioneers Program | MCIT / DEPI | Jun – Dec 2025 | [View](./02_DEPI_Microsoft_Data_Engineer_Certificate_of_Achievement.pdf) |
-| 3 | Machine Learning for Data Analysis (Score: 92%) | NTI – Digital Egypt Youth Program | Aug – Sep 2025 | [View](./03_NTI_Machine_Learning_for_Data_Analysis_Certificate_of_Achievement.pdf) |
-| 4 | Business English Track – Round 3 (DEPI Star Certified) | MCIT / DEPI – OTO Courses | Jun – Dec 2025 | [View](./04_DEPI_English_Business_Track_Certified.pdf) |
-| 5 | Build with AI – Generative AI & Prompt Engineering | Google Developer Groups (GDG) OnCampus, Arab Open University | 2026 | [View](./05_Build_with_AI_GDG_Certificate.pdf) |
-| 6 | The Principles of Writing Clean Code | Mahara-Tech (ITI Platform) | 2026 | [View](./06_Mahara_Tech_Clean_Code_Certificate.pdf) |
-| 7 | How to Present the Business Plan and Financial Feasibility | Edraak | 2024 | [View](./07_Edraak_Business_Plan_Financial_Feasibility.pdf) |
-| 8 | AI and Personal Brand (Grade: Excellent) | The Way Foundation | 2024 | [View](./08_The_Way_Foundation_AI_Personal_Brand.pdf) |
+| 01 | [Huawei Big Data Associate](./09_Huawei_Big_Data_Associate_Certificate.pdf) | Huawei | Aug 2026 | **95% · 80 hours** |
+| 02 | [Microsoft Data Engineer – DEPI](./02_DEPI_Microsoft_Data_Engineer_Certificate_of_Achievement.pdf) | MCIT / Digital Egypt Pioneers Initiative | Jun–Dec 2025 | Completed |
+| 03 | [DEPI Top Performer Recognition](./01_DEPI_Microsoft_Data_Engineer_Top_Performer_Recognition.pdf) | Ministry of Communications & Information Technology (MCIT) | 2025 | Top Performer |
+
+### Machine Learning & Artificial Intelligence
+
+| # | Certificate | Issuer | Date | Result |
+|---|---|---|---|---|
+| 04 | [Machine Learning for Data Analysis](./03_NTI_Machine_Learning_for_Data_Analysis_Certificate_of_Achievement.pdf) | NTI – Digital Egypt Youth Program | Aug–Sep 2025 | **92% · 90 technical hours** |
+| 05 | [Build with AI – Generative AI & Prompt Engineering](./05_Build_with_AI_GDG_Certificate.pdf) | GDG OnCampus – Arab Open University | 2026 | Completed |
+
+### Professional & Communication Skills
+
+| # | Certificate | Issuer | Date | Result |
+|---|---|---|---|---|
+| 06 | [Business English Track – Round 3](./04_DEPI_English_Business_Track_Certified.pdf) | MCIT / DEPI – OTO Courses | Jun–Dec 2025 | DEPI Star Certified |
+| 07 | [The Principles of Writing Clean Code](./06_Mahara_Tech_Clean_Code_Certificate.pdf) | Mahara-Tech (ITI Platform) | 2026 | Completed |
+| 08 | [How to Present the Business Plan and Financial Feasibility](./07_Edraak_Business_Plan_Financial_Feasibility.pdf) | Edraak | 2024 | Completed |
+| 09 | [AI and Personal Brand](./08_The_Way_Foundation_AI_Personal_Brand.pdf) | The Way Foundation | 2024 | Excellent |
 
 ---
 
-## 📖 Certificate Details
+## Featured achievement
 
-### 1. 🏆 Top Performer Recognition – DEPI Initiative
-Awarded by the **Ministry of Communications and Information Technology (MCIT)** in recognition of being one of the **top-performing students** in the Digital Egypt Pioneers Initiative (DEPI) across my governorate. This reflects consistent high performance throughout the Microsoft Data Engineer training track.
+### Huawei Big Data Associate — 95%
 
-### 2. Microsoft Data Engineer – Digital Egypt Pioneers Program
-A 6-month intensive track (**June – December 2025**) sponsored by MCIT under the Digital Egypt Pioneers Program, delivered in partnership with AMIT, Leading, El-Harefa, and OTO Courses. Covered core data engineering concepts aligned with the Microsoft learning path — data pipelines, storage, processing, and cloud-based data solutions.
+Completed the Huawei Big Data Associate program from **4 August to 30 August 2026**, with **80 training hours** and a final score of **95%**.
 
-### 3. Machine Learning for Data Analysis
-Completed under the **Digital Egypt Youth Program (NTI – National Telecommunication Institute)**, from **21/08/2025 to 18/09/2025**. Included **90 technical hours** plus **30 coaching hours** on freelancing, finishing with a score of **92%**. Focused on applying machine learning techniques to real-world data analysis problems.
-
-### 4. Business English Track – Round 3 (DEPI Star Certified)
-Completed the **Business English Track (Round 3)** as part of the Digital Egyptian Pioneers program, delivered via OTO Courses between **June and December 2025**. Earned the **DEPI Star** certification, reflecting strong professional English communication skills relevant to technical and business contexts.
-
-### 5. Build with AI – GDG OnCampus
-Attended the **"Build with AI"** workshop hosted by **Google Developer Groups (GDG) OnCampus – Arab Open University (2026)**. Gained hands-on experience with **Generative AI**, **Prompt Engineering**, and practical use of Google's AI technologies to solve real-world challenges.
-
-### 6. The Principles of Writing Clean Code
-A focused **1-hour 15-minute** course via **Mahara-Tech (ITI Platform)** covering the fundamentals of writing clean, maintainable, and readable code — a core software engineering practice applied across all my projects.
-
-### 7. How to Present the Business Plan and Financial Feasibility
-The third and final course in a specialization on business planning via **Edraak**, covering how to present a business plan and financial feasibility study to different types of stakeholders, understand financing tools, and persuade investors professionally. **8 training and interactive hours.**
-
-### 8. AI and Personal Brand
-A **4-hour** training session by **The Way Foundation**, completed with an **Excellent** grade, focused on leveraging AI to build and strengthen a personal brand — relevant to professional visibility and career growth in tech.
+[View Huawei certificate (PDF)](./09_Huawei_Big_Data_Associate_Certificate.pdf)
 
 ---
 
-## 🌟 Highlights
+## Highlights
 
-- 🏅 Recognized as one of the **top-performing students** in the DEPI Initiative across my governorate.
-- 📊 Completed the **Microsoft Data Engineer** track under the Digital Egypt Pioneers Program (6 months).
-- 🤖 Scored **92%** in Machine Learning for Data Analysis training (90 technical hours).
-- 🗣️ Certified in **Business English** for professional communication.
-- 💡 Trained in **Generative AI & Prompt Engineering** with Google Developer Groups.
-- 🧹 Studied **Clean Code** principles for better software engineering practices.
+- Earned **95%** in the Huawei Big Data Associate program (80 hours).
+- Recognized as a **DEPI Top Performer** across my governorate.
+- Completed the **Microsoft Data Engineer** training track under MCIT's Digital Egypt Pioneers Initiative.
+- Scored **92%** in NTI's Machine Learning for Data Analysis program (90 technical hours).
+- Completed hands-on learning in Generative AI, Prompt Engineering, Clean Code, and Business English.
 
 ---
 
-## 📬 Contact
+## Contact
 
-Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/muhammad-saadawy) or check out my [portfolio](https://saadawy-portfolio.vercel.app) and other projects on [GitHub](https://github.com/Saadawy-AI).
+- **GitHub:** [Saadawy-AI](https://github.com/Saadawy-AI)
+- **LinkedIn:** [Muhammad Saadawy](https://www.linkedin.com/in/muhammad-saadawy)
+- **Portfolio:** [saadawy-portfolio.vercel.app](https://saadawy-portfolio.vercel.app)
